@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Brothers Guest House – Mazimbu, Morogoro</title>
+<meta name="description" content="Three Brothers Guest House in Mazimbu, near Ipo Ipo, Morogoro. Clean, comfortable rooms. Book by WhatsApp or call. Nyumba ya wageni Mazimbu, Morogoro.">
+<meta name="theme-color" content="#1D3A2A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Three Brothers Guest House – Mazimbu, Morogoro">
+<meta property="og:description" content="Clean, comfortable rooms near Ipo Ipo, Morogoro. Book by WhatsApp or call.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🛏️%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --forest:#1D3A2A; --moss:#3F6B4E; --sage:#DCE6DA; --mist:#EEF3EC;
+  --paper:#F8FAF6; --ink:#15201A; --ochre:#C48A12; --muted:#52645A;
+  --serif:Georgia,"Noto Serif","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 var(--sans);color:var(--ink);background:var(--paper);
+  padding-bottom:76px}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0}
+h2{font-size:clamp(1.6rem,4.5vw,2.2rem);color:var(--forest)}
+h3{font-size:1.2rem}
+p{margin:0}
+section{padding:3.5rem 0}
+.lead{max-width:62ch;color:var(--muted);margin-top:.75rem}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  min-height:48px;padding:.7rem 1.4rem;border-radius:999px;border:2px solid transparent;
+  font:600 1rem var(--sans);text-decoration:none;cursor:pointer}
+.btn-primary{background:var(--ochre);color:var(--ink)}
+.btn-primary:hover{background:#d49a1f}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-dark{border-color:var(--forest);color:var(--forest)}
+.btn-dark:hover{background:var(--sage)}
+
+/* top bar */
+.top{position:absolute;inset:0 0 auto 0;z-index:3;padding:1rem 0;color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.brand{font:700 1.05rem var(--serif);text-decoration:none}
+.lang{display:flex;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;font:600 .9rem var(--sans);
+  padding:.45rem .9rem;min-height:40px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--forest)}
+
+/* hero (also a photo slot: photos/hero.jpg) */
+.hero{position:relative;background:var(--forest);color:#fff;overflow:hidden;
+  padding:7.5rem 0 9rem;isolation:isolate}
+.hero.has-photo{background-size:cover;background-position:center}
+.hero.has-photo::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(21,32,26,.55),rgba(21,32,26,.8))}
+.hero h1{font-size:clamp(2.1rem,7vw,3.6rem);max-width:16ch;letter-spacing:-.01em}
+.hero p.sub{max-width:46ch;margin-top:1rem;font-size:1.1rem;color:#e3ece1}
+.hero .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.ridge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:120px;z-index:-1}
+.hero.has-photo .ridge{z-index:0}
+
+/* photo slots */
+.slot{position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;
+  display:grid;place-items:center;text-align:center;padding:1rem;color:var(--moss);
+  background:repeating-linear-gradient(135deg,var(--sage) 0 14px,#E4ECE2 14px 28px);
+  border:1.5px dashed #9DB6A2}
+.slot svg{display:block;margin:0 auto .4rem;opacity:.8}
+.slot span{font-size:.9rem;font-weight:600}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot.has-photo{border:0}
+.slot.has-photo svg,.slot.has-photo span{display:none}
+
+/* about */
+.about{background:var(--mist)}
+.about p{max-width:66ch;margin-top:1rem}
+
+/* rooms */
+.grid{display:grid;gap:1.5rem;margin-top:2rem}
+@media(min-width:720px){.grid.rooms{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .grid.gallery{grid-template-columns:repeat(3,1fr)}}
+.grid.gallery{grid-template-columns:repeat(2,1fr);gap:.75rem}
+.room h3{margin:.9rem 0 .2rem}
+.price{color:var(--moss);font-weight:600}
+
+/* amenities */
+.amen{background:var(--forest);color:#fff}
+.amen h2{color:#fff}
+.amen ul{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;gap:.6rem 2rem;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.amen li{padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.25)}
+
+/* booking */
+form{display:grid;gap:1rem;margin-top:1.5rem;max-width:560px}
+@media(min-width:560px){form .two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}}
+label{display:block;font-weight:600;font-size:.95rem;margin-bottom:.3rem}
+input,select{width:100%;min-height:48px;padding:.6rem .8rem;font:1rem var(--sans);
+  border:1.5px solid #9DB6A2;border-radius:8px;background:#fff;color:var(--ink)}
+.contact-list{margin-top:1.5rem;display:grid;gap:.4rem}
+.contact-list a{color:var(--forest);font-weight:600}
+
+/* location */
+.loc{background:var(--mist)}
+.map{margin-top:1.5rem;border-radius:8px;overflow:hidden;border:1.5px solid #9DB6A2}
+.map iframe{display:block;width:100%;height:340px;border:0}
+.loc .btn{margin-top:1.25rem}
+
+footer{padding:2rem 0 1.5rem;color:var(--muted);font-size:.9rem}
+footer a{color:var(--forest)}
+
+/* mobile dock */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;gap:.6rem;
+  padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom,0px));
+  background:rgba(248,250,246,.96);border-top:1px solid #C9D7CB}
+.dock .btn{flex:1;min-height:48px}
+@media(min-width:820px){.dock{display:none}body{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ================================================================
+     EDIT HERE ONLY. Save (commit) and the site updates in ~1 minute.
+     ================================================================ -->
+<script>
+const CONFIG = {
+  // Phone in international format: no +, no spaces.
+  // This is the front-desk number already shown on the public Guest Card.
+  phone: "255717238156",
+  // WhatsApp number. Leave "" to use the phone number above.
+  whatsapp: "",
+  // Optional email shown in the contact section. Leave "" to hide it.
+  email: "",
+  // Text Google Maps searches for. Keep it close to your Maps listing name.
+  mapQuery: "Three Brothers Guest House, Mazimbu, Morogoro, Tanzania",
+  // Rooms. Change names, add or remove rooms. Price example: "TSh 15,000"
+  // Leave price "" to show "call for price". Photos: room-1.jpg, room-2.jpg ...
+  rooms: [
+    { en: "Standard Room", sw: "Chumba cha Kawaida", price: "TSh 15,000" },
+    { en: "Deluxe Room",   sw: "Chumba cha Deluxe",  price: "TSh 20,000" }
+  ],
+  // Delete any line that is not true for the guest house.
+  amenities: [
+    { en: "Clean, comfortable rooms", sw: "Vyumba safi na vyenye starehe" },
+    { en: "Alcohol-free cold drinks and refreshments", sw: "Vinywaji baridi visivyo na pombe" },
+    { en: "Wi-Fi",                    sw: "Wi-Fi" },
+    { en: "Hot water",                sw: "Maji ya moto" },
+    { en: "Parking",                  sw: "Maegesho" }
+  ]
+};
+</script>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Three Brothers Guest House</a>
+    <div class="lang" role="group" aria-label="Language / Lugha">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="sw" aria-pressed="false">SW</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero" data-photo="hero" style="padding-top:7.5rem">
+    <div class="wrap">
+      <h1 data-i18n="heroTitle"></h1>
+      <p class="sub" data-i18n="heroSub"></p>
+      <div class="actions">
+        <a class="btn btn-primary js-wa" href="#book" target="_blank" rel="noopener" data-i18n="bookWa"></a>
+        <a class="btn btn-ghost js-call" href="#" hidden data-i18n="call"></a>
+      </div>
+    </div>
+    <svg class="ridge" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 120V70l120-34 140 44 150-56 170 60 160-52 190 56 150-40 120 30v42z" fill="#3F6B4E" opacity=".55"/>
+      <path d="M0 120V92l160-26 180 34 200-40 200 38 220-34 240 30v26z" fill="#F8FAF6"/>
+    </svg>
+  </section>
+
+  <section class="about">
+    <div class="wrap">
+      <h2 data-i18n="aboutTitle"></h2>
+      <p data-i18n="aboutText"></p>
+    </div>
+  </section>
+
+  <section id="rooms-section">
+    <div class="wrap">
+      <h2 data-i18n="roomsTitle"></h2>
+      <p class="lead" data-i18n="roomsSub"></p>
+      <div class="grid rooms" id="rooms"></div>
+    </div>
+  </section>
+
+  <section class="amen">
+    <div class="wrap">
+      <h2 data-i18n="amTitle"></h2>
+      <ul id="amenities"></ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 data-i18n="galTitle"></h2>
+      <div class="grid gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <section id="book" class="about">
+    <div class="wrap">
+      <h2 data-i18n="bookTitle"></h2>
+      <p class="lead" data-i18n="bookSub"></p>
+      <form id="bookForm">
+        <div class="two">
+          <div><label for="in" data-i18n="checkin"></label><input type="date" id="in"></div>
+          <div><label for="out" data-i18n="checkout"></label><input type="date" id="out"></div>
+        </div>
+        <div class="two">
+          <div><label for="guests" data-i18n="guests"></label>
+            <select id="guests"></select></div>
+          <div><label for="room" data-i18n="room"></label>
+            <select id="room"></select></div>
+        </div>
+        <button class="btn btn-primary" type="submit" data-i18n="send"></button>
+      </form>
+      <div class="contact-list" id="contact"></div>
+    </div>
+  </section>
+
+  <section class="loc">
+    <div class="wrap">
+      <h2 data-i18n="locTitle"></h2>
+      <p class="lead" data-i18n="locText"></p>
+      <div class="map"><iframe id="map" title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <a class="btn btn-dark" id="dir" target="_blank" rel="noopener" data-i18n="directions"></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Three Brothers Guest House, Mazimbu, Morogoro, Tanzania.</span>
+    <span> <span data-i18n="credit"></span> <a href="https://lonyoriconsulting-maker.github.io" target="_blank" rel="noopener">LERO Systems / Consulting</a></span>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn btn-primary js-wa" href="#book" target="_blank" rel="noopener" data-i18n="whatsapp"></a>
+  <a class="btn btn-dark js-call" href="#" hidden data-i18n="call"></a>
+</div>
+
+<script>
+(function () {
+  var C = CONFIG;
+  var T = {
+    en: {
+      heroTitle: "A quiet, welcoming stay in Mazimbu, Morogoro",
+      heroSub: "Three Brothers Guest House, near Ipo Ipo. Book by WhatsApp or call us.",
+      bookWa: "Book on WhatsApp", whatsapp: "WhatsApp", call: "Call us",
+      aboutTitle: "About us",
+      aboutText: "Three Brothers Guest House is a family-run guest house in Mazimbu, near Ipo Ipo in Morogoro. We offer simple, clean rooms for travellers, workers and families visiting the area.",
+      roomsTitle: "Our rooms",
+      roomsSub: "Prices are per night. Call or message us for today's rate.",
+      perNight: "per night", askPrice: "Call or WhatsApp for price",
+      photoSoon: "Photo coming soon",
+      amTitle: "What we offer",
+      galTitle: "Photo gallery",
+      bookTitle: "Book your stay",
+      bookSub: "Choose your dates and room. We will open WhatsApp with your message ready to send.",
+      checkin: "Check-in", checkout: "Check-out", guests: "Guests", room: "Room",
+      send: "Send on WhatsApp",
+      locTitle: "Find us",
+      locText: "Mazimbu, near Ipo Ipo, Morogoro, Tanzania.",
+      directions: "Get directions in Google Maps",
+      credit: "Website created by",
+      guestN: function (n) { return n + (n === 1 ? " guest" : " guests"); },
+      msg: function (r, g, i, o) {
+        return "Hello Three Brothers Guest House, I would like to book a " + r +
+          " for " + g + (i ? ", check-in " + i : "") + (o ? ", check-out " + o : "") +
+          ". Please confirm availability and price. Thank you.";
+      },
+      msgPlain: "Hello Three Brothers Guest House, I would like to ask about a room."
+    },
+    sw: {
+      heroTitle: "Mahali tulivu na pa kukaribisha Mazimbu, Morogoro",
+      heroSub: "Three Brothers Guest House, karibu na Ipo Ipo. Weka nafasi kwa WhatsApp au tupigie simu.",
+      bookWa: "Weka nafasi WhatsApp", whatsapp: "WhatsApp", call: "Tupigie",
+      aboutTitle: "Kuhusu sisi",
+      aboutText: "Three Brothers Guest House ni nyumba ya wageni inayoendeshwa na familia, Mazimbu, karibu na Ipo Ipo mjini Morogoro. Tunatoa vyumba safi na rahisi kwa wasafiri, wafanyakazi na familia wanaotembelea eneo hili.",
+      roomsTitle: "Vyumba vyetu",
+      roomsSub: "Bei ni kwa usiku mmoja. Tupigie au tutumie ujumbe kupata bei ya leo.",
+      perNight: "kwa usiku", askPrice: "Piga au tuma WhatsApp kupata bei",
+      photoSoon: "Picha zinakuja hivi karibuni",
+      amTitle: "Tunachotoa",
+      galTitle: "Picha",
+      bookTitle: "Weka nafasi yako",
+      bookSub: "Chagua tarehe na chumba. Tutafungua WhatsApp na ujumbe tayari kutumwa.",
+      checkin: "Tarehe ya kuingia", checkout: "Tarehe ya kutoka", guests: "Wageni", room: "Chumba",
+      send: "Tuma kwa WhatsApp",
+      locTitle: "Tupate hapa",
+      locText: "Mazimbu, karibu na Ipo Ipo, Morogoro, Tanzania.",
+      directions: "Pata maelekezo kwenye Google Maps",
+      credit: "Tovuti imetengenezwa na",
+      guestN: function (n) { return "wageni " + n; },
+      msg: function (r, g, i, o) {
+        return "Habari Three Brothers Guest House, ningependa kuweka nafasi ya " + r +
+          " kwa " + g + (i ? ", kuingia " + i : "") + (o ? ", kutoka " + o : "") +
+          ". Tafadhali nithibitishieni upatikanaji na bei. Asanteni.";
+      },
+      msgPlain: "Habari Three Brothers Guest House, ningependa kuuliza kuhusu chumba."
+    }
+  };
+
+  var lang = "en";
+  try {
+    var saved = localStorage.getItem("tb-lang");
+    if (saved === "en" || saved === "sw") lang = saved;
+    else if ((navigator.language || "").toLowerCase().indexOf("sw") === 0) lang = "sw";
+  } catch (e) {}
+
+  var $ = function (s) { return document.querySelector(s); };
+  var t = function (k) { return T[lang][k]; };
+  var num = C.whatsapp || C.phone;
+  var CAMERA = '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.6-2h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.6"/></svg>';
+
+  function waLink(msg) {
+    return "https://wa.me/" + (num || "") + "?text=" + encodeURIComponent(msg);
+  }
+  function slot(name, label, alt) {
+    return '<div class="slot" data-photo="' + name + '" data-alt="' + alt + '">' +
+      CAMERA + "<span>" + label + "</span></div>";
+  }
+
+  function loadPhotos() {
+    document.querySelectorAll("[data-photo]").forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = "1";
+      var src = "photos/" + el.dataset.photo + ".jpg";
+      var im = new Image();
+      im.onload = function () {
+        el.classList.add("has-photo");
+        if (el.id === "hero") {
+          el.style.backgroundImage = "url(" + src + ")";
+        } else {
+          var i = document.createElement("img");
+          i.src = src; i.alt = el.dataset.alt || ""; i.loading = "lazy";
+          el.appendChild(i);
+        }
+      };
+      im.src = src;
+    });
+  }
+
+  function render() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      el.textContent = t(el.dataset.i18n);
+    });
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+    });
+
+    $("#rooms").innerHTML = C.rooms.map(function (r, i) {
+      return '<article class="room">' +
+        slot("room-" + (i + 1), r[lang] + ": " + t("photoSoon"), r[lang]) +
+        "<h3>" + r[lang] + "</h3>" +
+        '<p class="price">' + (r.price ? r.price + " " + t("perNight") : t("askPrice")) + "</p></article>";
+    }).join("");
+
+    $("#amenities").innerHTML = C.amenities.map(function (a) {
+      return "<li>" + a[lang] + "</li>";
+    }).join("");
+
+    var g = "";
+    for (var n = 1; n <= 6; n++) {
+      g += slot("gallery-" + n, t("photoSoon"), "Three Brothers Guest House " + n);
+    }
+    $("#gallery").innerHTML = g;
+
+    var roomSel = $("#room"), keep = roomSel.selectedIndex;
+    roomSel.innerHTML = C.rooms.map(function (r, i) {
+      return '<option value="' + i + '">' + r[lang] + "</option>";
+    }).join("");
+    roomSel.selectedIndex = keep > 0 ? keep : 0;
+
+    var gs = $("#guests"), gk = gs.selectedIndex;
+    var opts = "";
+    for (var k = 1; k <= 8; k++) opts += '<option value="' + k + '">' + t("guestN")(k) + "</option>";
+    gs.innerHTML = opts;
+    gs.selectedIndex = gk > 0 ? gk : 0;
+
+    document.querySelectorAll(".js-wa").forEach(function (a) {
+      a.href = waLink(t("msgPlain"));
+    });
+    document.querySelectorAll(".js-call").forEach(function (a) {
+      if (C.phone) { a.href = "tel:+" + C.phone; a.hidden = false; }
+    });
+
+    var c = "";
+    if (C.phone) c += '<a href="tel:+' + C.phone + '">+' + C.phone + "</a>";
+    if (C.email) c += '<a href="mailto:' + C.email + '">' + C.email + "</a>";
+    $("#contact").innerHTML = c;
+
+    loadPhotos();
+  }
+
+  document.querySelectorAll(".lang button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      lang = b.dataset.lang;
+      try { localStorage.setItem("tb-lang", lang); } catch (e) {}
+      render();
+    });
+  });
+
+  var today = new Date().toISOString().slice(0, 10);
+  $("#in").min = today; $("#out").min = today;
+  $("#in").addEventListener("change", function () {
+    $("#out").min = this.value || today;
+    if ($("#out").value && $("#out").value < this.value) $("#out").value = this.value;
+  });
+
+  $("#bookForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var r = C.rooms[$("#room").selectedIndex][lang];
+    var g = t("guestN")(Number($("#guests").value));
+    var msg = t("msg")(r, g, $("#in").value, $("#out").value);
+    window.open(waLink(msg), "_blank", "noopener");
+  });
+
+  var q = encodeURIComponent(C.mapQuery);
+  $("#map").src = "https://www.google.com/maps?q=" + q + "&output=embed";
+  $("#dir").href = "https://www.google.com/maps/search/?api=1&query=" + q;
+  $("#yr").textContent = new Date().getFullYear();
+
+  var ld = {
+    "@context": "https://schema.org", "@type": "LodgingBusiness",
+    name: "Three Brothers Guest House",
+    address: { "@type": "PostalAddress", streetAddress: "Mazimbu, near Ipo Ipo",
+      addressLocality: "Morogoro", addressRegion: "Morogoro", addressCountry: "TZ" }
+  };
+  if (C.phone) ld.telephone = "+" + C.phone;
+  if (C.email) ld.email = C.email;
+  var s = document.createElement("script");
+  s.type = "application/ld+json"; s.textContent = JSON.stringify(ld);
+  document.head.appendChild(s);
+
+  render();
+})();
+</script>
+</body>
+</html>
